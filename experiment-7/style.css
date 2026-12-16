@@ -26,6 +26,7 @@ header span {
     list-style:none;
     padding:0;
     margin:0;
+
 }
 
 .inline-block-menu li{
@@ -41,3 +42,25 @@ header span {
     color: rgb(251, 255, 0);
 }
 
+.float-menu ul{
+    list-style:none;
+    padding: 0;
+    margin:0;
+}
+
+.float-menu li{
+    float: left;
+    margin-right: 10px;
+}
+
+.float-menu a{
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 5px;
+    background-color:chartreuse;
+    color:blueviolet;
+}
+
+.clear{
+    clear: both;
+}
