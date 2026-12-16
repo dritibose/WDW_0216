@@ -1,0 +1,12 @@
+body{
+    margin:20px 2%;
+    border:2px solid black;
+    padding: 4px 8px 42px;
+    min-height: 160px;
+    font-family: "Times New Roman", serif;
+}
+
+header{
+    display: block;
+    background-color:deeppink;
+}
